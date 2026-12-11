@@ -1,0 +1,4 @@
+# Optional Windows/Linux CPU runtime for CameraDetector ONNX inference.
+# A model file must be supplied separately; this does not download weights.
+numpy>=1.26,<3
+onnxruntime>=1.18,<2

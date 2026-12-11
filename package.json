@@ -1,0 +1,87 @@
+{
+  "name": "vigilance",
+  "productName": "VIGILANCE",
+  "description": "VIGILANCE by NEUROX — Predict the Danger. Prevent the Impact.",
+  "author": "NEUROX",
+  "private": true,
+  "version": "1.0.2",
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "desktop:dev": "node scripts/desktop-dev.mjs",
+    "desktop:setup": "npm ci && npm run setup:backend",
+    "desktop:build": "npm run setup:backend && powershell -ExecutionPolicy Bypass -File scripts/generate-icon.ps1 && npm run build && powershell -ExecutionPolicy Bypass -File scripts/prepare-python-runtime.ps1 && electron-builder --win nsis portable",
+    "backend": "node --env-file-if-exists=.env backend/src/server.js",
+    "setup:backend": "npm --prefix backend ci"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.172.0",
+    "three-mesh-bvh": "0.9.18",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.172.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^39.0.0",
+    "electron-builder": "^26.0.12",
+    "typescript": "~5.7.2",
+    "vite": "^6.0.7"
+  },
+  "build": {
+    "appId": "com.neurox.vigilance",
+    "productName": "VIGILANCE",
+    "asar": true,
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "backend/src/**/*",
+      "backend/package.json",
+      "build/app.ico",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "python",
+        "to": "python",
+        "filter": [
+          "main.py",
+          "ai/**/*",
+          "communication/**/*",
+          "config/**/*"
+        ]
+      },
+      {
+        "from": "build/python-runtime",
+        "to": "python-runtime"
+      }
+    ],
+    "win": {
+      "icon": "build/app.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "VIGILANCE",
+      "installerIcon": "build/app.ico",
+      "uninstallerIcon": "build/app.ico"
+    }
+  }
+}

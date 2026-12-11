@@ -1,0 +1,8 @@
+# The Python worker and the complete AI pipeline (Phases 4-8) use the standard library only.
+# Python >= 3.10 is required. Nothing here installs a model, and no camera detections are fabricated.
+#
+# OPTIONAL camera detector: uncomment these only if you supply explicit ONNX weights with
+# COLLISION_RADAR_CAMERA_MODEL. Without weights AND these packages the worker reports
+# cameraDetector.ready=false and does not emit camera detections.
+# numpy>=1.26
+# onnxruntime>=1.17

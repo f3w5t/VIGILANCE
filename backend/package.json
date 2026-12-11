@@ -1,0 +1,12 @@
+{
+  "name": "collision-radar-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js session/WebSocket backend that supervises the Python AI worker. Not an AI engine.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env src/server.js"
+  },
+  "dependencies": { "ws": "^8.18.0" }
+}
