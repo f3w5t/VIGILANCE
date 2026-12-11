@@ -1,210 +1,267 @@
 <div align="center">
+  <img src="branding/assets/Neon%20Radar%20Shield%20Car%20Icon.png" alt="VIGILANCE app icon" width="160" />
+  <h1>VIGILANCE</h1>
+  <h3>Intelligent Collision Prediction &amp; Prevention System</h3>
+  <p><strong>Predict the Danger. Prevent the Impact.</strong></p>
+  <p>Developed by <strong>NEUROX</strong> — Intelligent Systems &amp; Technology Team</p>
 
-# VIGILANCE
-
-### Intelligent Collision Prediction & Prevention System
-
-**Predict the Danger. Prevent the Impact.**
-
-[![React](https://img.shields.io/badge/React-UI-61DAFB?logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Application%20Logic-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Python](https://img.shields.io/badge/Python-AI%20Worker-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Electron](https://img.shields.io/badge/Electron-Desktop%20App-47848F?logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![Three.js](https://img.shields.io/badge/Three.js-3D%20Visualization-000000?logo=threedotjs&logoColor=white)](https://threejs.org/)
-
-**Developed by NEUROX — Intelligent Systems & Technology Team**
-
+  <p>
+    <a href="https://github.com/f3w5t/VIGILANCE/stargazers"><img src="https://img.shields.io/github/stars/f3w5t/VIGILANCE?style=for-the-badge&color=00c8e8" alt="GitHub stars" /></a>
+    <a href="https://github.com/f3w5t/VIGILANCE/network/members"><img src="https://img.shields.io/github/forks/f3w5t/VIGILANCE?style=for-the-badge&color=64748b" alt="GitHub forks" /></a>
+    <a href="https://github.com/f3w5t/VIGILANCE/blob/main/LICENSE"><img src="https://img.shields.io/github/license/f3w5t/VIGILANCE?style=for-the-badge&color=22c55e" alt="MIT License" /></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/React-18.3-61DAFB?logo=react&logoColor=111827" alt="React" />
+    <img src="https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Python-AI%20Worker-3776AB?logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Electron-Desktop-47848F?logo=electron&logoColor=white" alt="Electron" />
+    <img src="https://img.shields.io/badge/Three.js-3D%20Visualization-black?logo=threedotjs&logoColor=white" alt="Three.js" />
+    <img src="https://img.shields.io/badge/Platform-Windows-0078D4?logo=windows&logoColor=white" alt="Windows" />
+  </p>
 </div>
+
+---
+
+## Table of Contents
+
+- [Overview](#overview)
+- [Why VIGILANCE](#why-vigilance)
+- [Core Capabilities](#core-capabilities)
+- [How It Works](#how-it-works)
+- [System Architecture](#system-architecture)
+- [Technology Stack](#technology-stack)
+- [Project Structure](#project-structure)
+- [Getting Started](#getting-started)
+- [Development Commands](#development-commands)
+- [Building for Windows](#building-for-windows)
+- [Safety and Project Scope](#safety-and-project-scope)
+- [Team](#team)
+- [License](#license)
 
 ---
 
 ## Overview
 
-**VIGILANCE** is an AI-powered intelligent driving and collision-prevention system designed to identify potential road hazards before they become collisions. It brings together vehicle-motion analysis, trajectory prediction, physics-based simulation, and AI-driven decision-making in an interactive desktop application.
+**VIGILANCE** is an AI-powered intelligent driving and collision-prevention system. It is designed to anticipate potentially dangerous driving situations by analyzing vehicle movement, forecasting trajectories, and evaluating possible safety maneuvers before a collision occurs.
 
-The system evaluates the simulated driving situation, analyzes the movement of the ego vehicle and surrounding obstacles, and assesses possible safety actions. Depending on the scenario, these actions can include **emergency braking** and **obstacle avoidance**.
+The project combines a physics-based simulation layer, an interactive 3D environment, and a dedicated Python AI worker. Together, these components demonstrate how an intelligent driving system can assess a developing road hazard and evaluate responses such as **emergency braking** and **obstacle avoidance**.
 
-Rather than only showing a collision after it happens, VIGILANCE focuses on anticipating risk and evaluating how an intelligent driving system can respond.
+VIGILANCE is delivered as a Windows desktop application built with Electron, while its interface and 3D visualization are developed with React, TypeScript, and Three.js.
 
-## At a Glance
+## Why VIGILANCE
 
-| Area | Description |
-|---|---|
-| **Purpose** | Predict potential collisions and evaluate preventive driving actions. |
-| **Visualization** | Interactive 3D driving scenes and predicted trajectories. |
-| **Simulation** | Vehicle motion and collision scenarios using physics-based calculations. |
-| **Decision-making** | Python-powered AI worker evaluates possible safety maneuvers. |
-| **Desktop platform** | Windows desktop application powered by Electron. |
+A collision-prevention system should do more than display an impact. It should help anticipate risk, understand how a situation is developing, and evaluate a response.
+
+VIGILANCE brings these ideas into one interactive project:
+
+- **Anticipate:** analyze the current simulated driving situation and estimate what may happen next.
+- **Understand:** visualize vehicle movement and predicted trajectories in a 3D scene.
+- **Evaluate:** use the AI worker to assess potential safety actions.
+- **Demonstrate:** connect software engineering, AI decision-making, physics, and real-time visualization in a single desktop application.
 
 ## Core Capabilities
 
-### Collision Risk Prediction
-Analyze the positions and movement of vehicles and obstacles to identify situations that may develop into collisions.
-
-### Trajectory Forecasting
-Estimate future movement and visualize predicted paths to make potential conflicts easier to understand.
-
-### AI-Assisted Maneuver Selection
-Evaluate candidate responses to a developing hazard and select a suitable safety action, such as braking or obstacle avoidance.
-
-### Physics-Based Vehicle Simulation
-Use motion and vehicle-dynamics calculations to make scenario behavior more meaningful than a simple visual animation.
-
-### Interactive 3D Environment
-Explore driving scenarios through a Three.js-powered scene with visual representations of vehicles, obstacles, and trajectory information.
-
-### Desktop Experience
-Run the application in an Electron desktop shell while keeping the web-based interface and simulation technology.
+| Capability | Description |
+|---|---|
+| **Collision Risk Prediction** | Analyze the state and movement of the ego vehicle and surrounding obstacles to identify developing collision risks. |
+| **Trajectory Forecasting** | Estimate future movement and display predicted paths to make potential conflicts easier to understand. |
+| **AI-Assisted Maneuver Selection** | Evaluate candidate safety responses, including braking and obstacle avoidance. |
+| **Physics-Based Simulation** | Use motion and vehicle-dynamics calculations to support scenario behavior. |
+| **Interactive 3D Visualization** | Explore driving situations, vehicles, obstacles, and predicted trajectories through a Three.js scene. |
+| **Desktop Application** | Run the project in a dedicated Electron desktop window with a locally managed backend and AI worker. |
 
 ## How It Works
 
-The high-level workflow is:
+At a high level, the application follows this workflow:
 
-1. **Scenario input** — A driving scenario defines the ego vehicle and its surrounding environment.
-2. **State analysis** — The application reads vehicle and obstacle states, including their motion.
+1. **Scenario input** — A simulated driving situation defines the ego vehicle and its surrounding environment.
+2. **State analysis** — The application processes the available vehicle and obstacle states.
 3. **Prediction** — The system estimates future movement and evaluates possible collision risks.
-4. **Decision evaluation** — The AI worker assesses available maneuvers and chooses a safety response.
-5. **Simulation and visualization** — The application presents vehicle behavior, predicted trajectories, and the resulting response.
+4. **Decision evaluation** — The Python AI worker assesses candidate maneuvers and returns its decision information.
+5. **Simulation and visualization** — The application presents the driving situation, predicted trajectories, and the resulting response.
 
 ## System Architecture
 
 ```mermaid
 flowchart TD
-    A[User] --> B[Electron Desktop Shell]
-    B --> C[React + TypeScript Interface]
-    C --> D[3D Scene and Visualization]
-    C --> E[Simulation and Physics Logic]
-    E --> F[Vehicle State and Predicted Trajectories]
-    F --> G[Python AI Worker]
-    G --> H[Maneuver Evaluation]
-    H --> I[Safety Decision]
-    I --> C
+    U[User] --> E[Electron Desktop Shell]
+    E --> R[React + TypeScript UI]
+    R --> V[Three.js 3D Visualization]
+    R --> S[Simulation and Physics Layer]
+    S --> W[Local WebSocket Backend]
+    W --> M[Simulation Manager]
+    M --> P[Python AI Worker]
+    P --> D[AI Decision / Maneuver Evaluation]
+    D --> W
+    W --> R
 ```
 
 ### Main Components
 
 | Component | Responsibility |
 |---|---|
-| **Electron** | Provides the desktop application shell and launches the application interface. |
+| **Electron** | Creates the desktop window, loads the application, and manages the local backend lifecycle. |
 | **React + TypeScript** | Implements the user interface, application state, and interaction flow. |
 | **Three.js** | Renders the interactive 3D driving environment. |
-| **Physics / Simulation Layer** | Calculates vehicle motion and supports scenario simulation. |
-| **Python AI Worker** | Processes decision-making tasks and evaluates candidate safety maneuvers. |
+| **Node.js Backend** | Hosts the local HTTP/WebSocket service and coordinates simulation sessions. |
+| **Python AI Worker** | Runs the AI-side processing and communicates with the backend through a framed standard-I/O protocol. |
+| **Vite** | Provides the frontend development server and production build. |
 
 ## Technology Stack
 
-- **React** — Component-based user interface.
-- **TypeScript** — Application logic and structured frontend development.
-- **Three.js** — Real-time 3D scene rendering.
-- **Python** — AI decision-making worker.
-- **Electron** — Cross-platform desktop application framework, with the current packaging targeting Windows.
-- **Vite** — Frontend development and build tooling.
+| Technology | Role in VIGILANCE |
+|---|---|
+| [React](https://react.dev/) | User interface |
+| [TypeScript](https://www.typescriptlang.org/) | Frontend application logic and type safety |
+| [Three.js](https://threejs.org/) | 3D scene rendering |
+| [Python](https://www.python.org/) | AI worker |
+| [Node.js](https://nodejs.org/) | Local backend and process management |
+| [WebSocket](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API) (`ws`) | Local real-time communication |
+| [Electron](https://www.electronjs.org/) | Desktop application framework |
+| [Vite](https://vite.dev/) | Development server and frontend bundling |
+| [Electron Builder](https://www.electron.build/) | Windows installer and portable packaging |
+
+## Project Structure
+
+The repository is organized into the following main areas:
+
+```text
+VIGILANCE/
+├── backend/                 # Local Node.js backend and WebSocket/session handling
+│   ├── package.json
+│   └── package-lock.json
+├── branding/
+│   └── assets/              # Application branding and source icon assets
+├── build/                   # Desktop build resources and generated runtime assets
+├── electron/                # Electron main process and preload bridge
+├── public/                  # Static files served by the frontend
+├── python/                  # Python AI worker, communication, and configuration
+├── scripts/                 # Development, icon-generation, and packaging scripts
+├── src/                     # React, TypeScript, simulation, and visualization source
+├── LICENSE                  # MIT License
+├── package.json             # Root dependencies and application scripts
+├── package-lock.json        # Locked root JavaScript dependencies
+├── index.html               # Frontend HTML entry point
+├── tsconfig.json            # TypeScript configuration
+└── vite.config.ts           # Vite configuration
+```
 
 ## Getting Started
 
-> These instructions describe the development workflow. Install the dependencies required by both the JavaScript application and the Python AI worker before launching the project.
+These instructions describe the **Windows desktop development workflow** represented by the current project scripts.
 
 ### Prerequisites
 
-- Node.js and npm.
-- Python 3.12 (the bundled worker has been validated with Python 3.12.10).
-- The source package's required JavaScript and Python dependencies.
+Install the following tools:
 
-### 1. Get the Source
+- **Windows** with PowerShell.
+- **Node.js 22 or newer** and npm.
+- **Python 3.10 or newer** for running the AI worker during development.
+- An internet connection for installing dependencies and, when building the desktop package, downloading the Python embeddable runtime.
 
-Clone the repository or extract the source package, then open a terminal in the project root.
+> The Windows packaging script currently prepares Python **3.12.10** as an embedded runtime for the packaged application.
 
-```bash
-git clone <YOUR_REPOSITORY_URL>
-cd <PROJECT_DIRECTORY>
-```
-
-Replace the repository URL and directory name with the values used for your GitHub repository.
-
-### 2. Install JavaScript Dependencies
+### 1. Clone the Repository
 
 ```bash
-npm install
+git clone https://github.com/f3w5t/VIGILANCE.git
+cd VIGILANCE
 ```
 
-### 3. Install Python Dependencies
+### 2. Install Project Dependencies
 
-Create and activate a virtual environment if the project provides a Python requirements file, then install the listed dependencies:
+From the repository root, run:
 
 ```bash
-python -m venv .venv
-
-# Windows PowerShell
-.\.venv\Scripts\Activate.ps1
-
-# Install only when requirements.txt is included in the source package
-pip install -r requirements.txt
+npm run desktop:setup
 ```
 
-If the AI worker has its own requirements file or setup instructions, use the file located in that worker's directory.
+This command installs the root JavaScript dependencies and the backend dependencies using the lockfiles included in the repository.
 
-### 4. Run in Development Mode
+### 3. Check Python
+
+```bash
+python --version
+```
+
+The development backend resolves Python from `COLLISION_RADAR_PYTHON` when configured; otherwise, it checks the project-local `python/.venv` environment and then available Python launchers on `PATH`.
+
+To specify a particular Python executable in **PowerShell**:
+
+```powershell
+$env:COLLISION_RADAR_PYTHON = "C:\Path\To\Python\python.exe"
+```
+
+Set this in the same terminal session before launching VIGILANCE. Make sure that interpreter has the Python packages required by the worker.
+
+### 4. Launch VIGILANCE in Development Mode
 
 ```bash
 npm run desktop:dev
 ```
 
-### 5. Build the Desktop Application
+This starts the Vite development server and opens the Electron desktop application. Electron starts the local backend, which supervises the Python worker when a simulation session requires it.
 
-```bash
+## Development Commands
+
+Run these commands from the project root:
+
+| Command | Description |
+|---|---|
+| `npm run desktop:setup` | Install root and backend Node.js dependencies. |
+| `npm run desktop:dev` | Start the Vite development server and Electron desktop app. |
+| `npm run dev` | Start the Vite frontend development server. |
+| `npm run build` | Run the TypeScript check and create the Vite production build. |
+| `npm run preview` | Preview the Vite production build. |
+| `npm run backend` | Start the local Node.js backend directly. |
+| `npm run desktop:build` | Prepare assets and Python runtime, build the frontend, and package Windows applications. |
+
+## Building for Windows
+
+To create the Windows installer and portable application:
+
+```powershell
 npm run desktop:build
 ```
 
-The build output and generated installer formats depend on the Electron Builder configuration included in the source package.
+The script performs the following steps:
 
-## Project Structure
+1. Installs backend dependencies.
+2. Generates the Windows application icon from the source branding asset.
+3. Runs the TypeScript check and Vite production build.
+4. Prepares the Python 3.12.10 embeddable runtime.
+5. Runs Electron Builder for the **NSIS installer** and **portable executable** targets.
 
-The source package is organized around the following logical components. Exact directory names may differ between project versions.
+Build artifacts are written to:
 
 ```text
-VIGILANCE/
-├── Electron Desktop Layer/   # Electron main process and preload integration
-├── Frontend/                 # React and TypeScript application
-├── 3D Visualization/         # Three.js scene and visual components
-├── Simulation/               # Vehicle motion and physics calculations
-├── AI Worker/                # Python decision-making engine
-├── Assets/                   # Icons, images, and other application assets
-├── Configuration/            # Build and application configuration
-└── README.md
+release/
 ```
 
-## Safety and Scope
+The first packaged build downloads the Python embeddable runtime from Python.org, so an internet connection is required during that step.
 
-VIGILANCE is a simulation and decision-support project intended to demonstrate intelligent collision prediction and preventive maneuver evaluation. Its output should **not** be treated as a certified automotive safety system or as a substitute for a human driver, vehicle safety equipment, or professional engineering validation.
+## Safety and Project Scope
 
-Real-world deployment would require extensive validation, hardware integration, safety engineering, and testing under applicable automotive standards.
+VIGILANCE is a software simulation and decision-support project. It is intended for experimentation, demonstration, and educational purposes. **It is not a certified automotive safety system** and must not be used as the sole basis for real-world driving decisions or vehicle control.
 
-## Development Notes
-
-- Keep the Electron renderer isolated from privileged Node.js APIs. Use the project's preload and IPC boundary for controlled communication.
-- Keep AI-worker dependencies documented and reproducible.
-- Validate changes to physics and maneuver selection with repeatable scenarios.
-- Do not commit credentials, private keys, local environment files, virtual environments, or generated build folders.
+Real-world deployment would require extensive validation, suitable sensors and hardware integration, safety engineering, and compliance testing against applicable automotive standards.
 
 ## Team
 
 <div align="center">
-
-### NEUROX
-**Intelligent Systems & Technology Team**
-
-*Building intelligent systems that anticipate risk and act before impact.*
-
+  <h3>NEUROX</h3>
+  <p><strong>Intelligent Systems &amp; Technology Team</strong></p>
+  <p><em>Building intelligent systems that anticipate risk and act before impact.</em></p>
 </div>
 
 ## License
 
-No license is specified in this README. Before publishing the repository publicly, add the appropriate `LICENSE` file and update this section to reflect the project's actual licensing terms.
+This project is licensed under the **MIT License**. See the [`LICENSE`](LICENSE) file for the full license text.
 
 ---
 
 <div align="center">
-
-**VIGILANCE — Predict the Danger. Prevent the Impact.**
-
+  <strong>VIGILANCE</strong><br />
+  <em>Predict the Danger. Prevent the Impact.</em><br /><br />
+  Made by <strong>NEUROX</strong> with a focus on intelligent systems and safer decision-making.
 </div>
